@@ -83,7 +83,7 @@
     {
       "facility": "箱根 大平台みなと荘",
       "date": "2027-01-08",
-      "status": "一部空き"
+      "status": "予約あり"
     },
     {
       "facility": "箱根 大平台みなと荘",
@@ -148,7 +148,7 @@
     {
       "facility": "箱根 大平台みなと荘",
       "date": "2027-01-21",
-      "status": "予約あり"
+      "status": "一部空き"
     },
     {
       "facility": "箱根 大平台みなと荘",
@@ -158,9 +158,9 @@
   ],
   "lastNotified": {},
   "flags": {
-    "2027-01-08|一部空き": true
+    "2027-01-21|一部空き": true
   },
-  "lastCheckedAt": "2026-12-23T02:47:56.469Z",
+  "lastCheckedAt": "2026-12-23T09:12:32.681Z",
   "runSource": "github-actions",
   "workflowTrigger": "schedule"
 }
