@@ -2,11 +2,6 @@
   "records": [
     {
       "facility": "箱根 大平台みなと荘",
-      "date": "2026-12-27",
-      "status": "受付期間外"
-    },
-    {
-      "facility": "箱根 大平台みなと荘",
       "date": "2026-12-28",
       "status": "受付期間外"
     },
@@ -28,7 +23,7 @@
     {
       "facility": "箱根 大平台みなと荘",
       "date": "2027-01-01",
-      "status": "予約あり"
+      "status": "受付期間外"
     },
     {
       "facility": "箱根 大平台みなと荘",
@@ -154,11 +149,16 @@
       "facility": "箱根 大平台みなと荘",
       "date": "2027-01-26",
       "status": "休業日"
+    },
+    {
+      "facility": "箱根 大平台みなと荘",
+      "date": "2027-01-27",
+      "status": "休業日"
     }
   ],
   "lastNotified": {},
   "flags": {},
-  "lastCheckedAt": "2026-12-27T11:15:51.779Z",
+  "lastCheckedAt": "2026-12-27T21:30:59.981Z",
   "runSource": "github-actions",
   "workflowTrigger": "schedule"
 }
